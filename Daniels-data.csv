@@ -1,0 +1,51 @@
+ID,Name,Gender,Age,Department,Level,Attendance_%,Test_Score,Exam_Score,Study_Hours,Grade,State,Fees_Paid,Registration_Date
+001,Ada Okafor,Female,20,Biology,200,85,78,82,12,B,Enugu,Yes,2026-01-10
+002,Musa Bello,male,22,BIOLOGY,200,72,65,70,8,C,Kaduna,yes,10/01/2026
+003, Chinedu Obi,Male,21,Chemistry,300,91,88,90,15,A,Anambra,YES,"Jan 11, 2026"
+004,Fatima Yusuf,FEMALE,19,chemistry,100,68,55,61,6,D,Kano,No,2026/01/11
+005,Grace Eze,Female,23,Microbiology,400,95,92,94,18,A,Enugu,Yes,12-01-2026
+006,Ibrahim Sani,male,24,Micro Biology,400,88,74,79,11,B,Kaduna,Y,2026-01-12
+007,Blessing  Peter,Female,20,Biochemistry,200,79,81,76,10,B,Delta,yes,13/01/2026
+008,john ade,male,21,biochemistry,200,82,69,73,9,C,Lagos,No,2026-01-13
+009,Aisha Mohammed,Female,20,Biology,300,90,85,88,14,A,Kano,Yes,14/01/2026
+010,Emeka Nnamdi,Male,22,Chemistry,300,75,62,68,7,C,Abia,yes,2026-01-14
+011,Sarah James,female,19,Microbiology,100,63,48,55,5,F,Lagos,No,15/01/2026
+012,Daniel Brown,Male,25,Biology,500,87,79,84,13,B,Rivers,YES,15-01-2026
+013,Mary John,Female,21,Biochemistry,300,93,89,91,16,A,Plateau,Yes,2026-01-16
+014,Yusuf Ali,Male,20,Chemistry,200,71,58,64,6,D,Sokoto,No,16/01/2026
+015,Esther  Okoro,Female,22,Microbiology,300,86,77,80,12,B,Imo,yes,2026/01/17
+016,Peter Obi,Male,23,BIOCHEMISTRY,400,89,84,87,14,A,Anambra,Yes,17/01/2026
+017,Hauwa Musa,female,19,Biology,100,76,67,72,8,C,Kaduna,No,2026-01-18
+018,Samuel Adeyemi,Male,21,Chemistry,200,81,73,78,10,B,Oyo,YES,18/01/2026
+019,Vivian  Ojo,Female,20,Microbiology,200,84,80,83,11,B,Edo,Yes,19/01/2026
+020,Ibrahim Sani,Male,24,Micro Biology,400,88,74,79,11,B,Kaduna,Y,2026-01-12
+021,David Williams,Male,26,Biology,500,92,91,89,17,A,Rivers,yes,20/01/2026
+022,Ngozi  Chukwu,Female,22,Biochemistry,300,78,66,71,9,C,Abia,Yes,21/01/2026
+023,Mohammed Umar,male,20,Chemistry,100,69,52,59,5,D,Kaduna,No,21/01/2026
+024,Janet Smith,Female,21,Microbiology,200,83,75,77,10,B,Lagos,YES,22/01/2026
+025,Kingsley Nwosu,Male,23,Biochemistry,400,96,93,95,20,A,Imo,Yes,22/01/2026
+026,Peace  Daniel,female,19,Biology,100,74,61,65,7,C,Benue,No,23/01/2026
+027,Abdullahi Garba,Male,22,chemistry,300,80,70,75,9,B,Kano,yes,24/01/2026
+028,Ruth Joseph,Female,20,Microbiology,200,89,82,86,13,A,Kaduna,Yes,24/01/2026
+029,Michael  James,Male,21,Biology,300,77,64,69,8,C,Lagos,Y,25/01/2026
+030,Amina Lawal,Female,22,Biochemistry,300,94,87,92,16,A,Kano,YES,25/01/2026
+031,Victor Okeke,Male,20,Biology,200,85,76,81,12,B,Enugu,Yes,26/01/2026
+032,Elizabeth  Brown,Female,19,Micro Biology,100,67,54,60,6,D,Lagos,No,27/01/2026
+033,Ahmed Musa,Male,21,Chemistry,200,79,68,74,9,C,Kano,yes,27/01/2026
+034,Sharon Peters,Female,23,Biochemistry,400,91,86,90,15,A,Delta,Yes,28/01/2026
+035,Tunde Balogun,Male,22,Biology,300,73,59,63,6,D,Oyo,No,28/01/2026
+036,Deborah  Paul,Female,20,Microbiology,200,86,79,82,12,B,Rivers,Yes,29/01/2026
+037,Hassan Ibrahim,Male,24,Chemistry,400,88,81,85,13,B,Kaduna,YES,30/01/2026
+038,Favour Grace,Female,21,Biochemistry,300,90,83,88,14,A,Enugu,yes,30/01/2026
+039,Samuel Adeyemi,Male,21,Chemistry,200,81,73,78,10,B,Oyo,YES,18/01/2026
+040,Chioma Eze,Female,22,Biology,300,84,77,80,11,B,Imo,Yes,31/01/2026
+041,Usman Bello,Male,27,Biology,500,101,88,92,15,A,Kaduna,Yes,2026-02-01
+042,Linda Okafor,Female,18,Chemistry,100,59,45,51,4,F,Enugu,No,02/02/2026
+043,Gabriel  Umeh,Male,20,Microbiology,200,82,71,76,9,B,Anambra,yes,2026-02-02
+044, Zainab Ahmed,FEMALE,21,BIOLOGY,300,87,80,85,13,B,Kano,YES,03/02/2026
+045,Paul Johnson,Male,-,Biochemistry,400,93,90,94,18,A,Lagos,Yes,03/02/2026
+046,Mercy  John,Female,20,Microbiology,200,79,68,73,8,C,Benue,yes,04/02/2026
+047,David Williams,Male,26,Biology,500,92,91,89,17,A,Rivers,YES,20/01/2026
+048,Ruth Joseph,Female,20,Microbiology,200,89,82,86,13,A,Kaduna,Yes,24/01/2026
+049,Emmanuel  Okafor,Male,22,Bio-chemistry,300,84,,79,10,B,Enugu,yes,05/02/2026
+050,Sarah James,female,nineteen,Microbiology,100,63%,48,55,five,F,Lagos,No,15/01/2026
